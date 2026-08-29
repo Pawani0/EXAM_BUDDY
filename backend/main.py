@@ -1720,6 +1720,8 @@ def get_public_categories(response: Response, db: Session = Depends(get_db)):
 @app.get("/universities")
 def get_universities(db: Session = Depends(get_db)):
     from models import University
+import utils.transport
+import utils.session
     universities = db.query(University).order_by(University.display_order).all()
     return universities
 

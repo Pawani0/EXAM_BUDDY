@@ -19,8 +19,6 @@ build/
 dist/
 
 # Python environments
-.env
-.env.*
 .venv/
 venv/
 ENV/
@@ -38,7 +36,6 @@ package-lock.json
 pnpm-lock.yaml
 
 # IDE / Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -48,3 +45,4 @@ pnpm-lock.yaml
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
